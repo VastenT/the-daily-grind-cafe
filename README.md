@@ -3,7 +3,7 @@
 A modern, fast, and fully responsive single-page application (SPA) built for a premium urban coffee house. This is my 10th web development project, focusing on React state management, dynamic component rendering, and responsive design systems.
 
 ## 🚀 Live Demo
-[View Live Site]()
+[View Live Site](https://vastent.github.io/the-daily-grind-cafe/)
 
 ## ✨ Key Features
 * **Interactive Shopping Cart:** Users can seamlessly browse the menu, add items to their cart, and see the total price update in real-time.
